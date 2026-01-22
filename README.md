@@ -30,3 +30,17 @@ Highlights the café’s coffee offerings.
 ### Juice Selection
 ![Juice](img/Screenshot%20(117).png)
 Highlights the café’s coffee offerings.
+
+## About the Authors
+
+<img src="img/MyPic.jpg" width="150" style="border-radius:50%">
+
+**Name:** Mycka P. Valoroso | Collaborator 
+**Email:** 202380059@psu.palawan.edu.ph
+
+<a href="https://web.facebook.com/ibybemy">
+  <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Facebook.png" width="30">
+</a>
+<a href="https://github.com/mycka4">
+  <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Github.png" width="30">
+</a>
