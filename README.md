@@ -8,3 +8,25 @@ Cozy Cup Cafe is a simple café website that showcases meals, coffee, and bevera
 - Menu section with meals, coffee, and juices
 - Product images with names, descriptions, and prices
 - Action buttons for Buy Now and Add to Cart
+
+## Screen Captures
+
+### Home Page
+![Home Page](img/Screenshot%20(112).png)  
+A welcoming homepage that introduces Cozy Cup Cafe.
+
+### Menu Section
+![Menu Section](img/Screenshot%20(113).png)  
+Displays different menu categories such as meals, coffee, and juices.
+
+### Meals
+![Meals](img/Screenshot%20(114).png)  
+Shows available meal options with images, descriptions, and prices.
+
+### Coffee Selection
+![Coffee](img/Screenshot%20(115).png)
+Highlights the café’s coffee offerings.
+
+### Juice Selection
+![Juice](img/Screenshot%20(117).png)
+Highlights the café’s coffee offerings.
