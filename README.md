@@ -29,7 +29,7 @@ Highlights the café’s coffee offerings.
 
 ### Juice Selection
 ![Juice](img/Screenshot%20(117).png)
-Highlights the café’s coffee offerings.
+Displays the different flavors and type of juice.
 
 ## About the Authors
 
