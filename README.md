@@ -35,12 +35,25 @@ Displays the different flavors and type of juice.
 
 <img src="img/MyPic.jpg" width="150" style="border-radius:50%">
 
-**Name:** Mycka P. Valoroso | Collaborator 
+**Name:** Mycka P. Valoroso | Collaborator  
 **Email:** 202380059@psu.palawan.edu.ph
 
 <a href="https://web.facebook.com/ibybemy">
   <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Facebook.png" width="30">
 </a>
 <a href="https://github.com/mycka4">
+  <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Github.png" width="30">
+</a>
+
+
+<img src="img/IMG.jpg" width="150" style="border-radius:50%">
+
+**Name:** Alliah E. Mahilum | Owner  
+**Email:** 202380062@psu.palawan.edu.ph
+
+<a href="https://www.facebook.com/share/1N6NCVebsd/">
+  <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Facebook.png" width="30">
+</a>
+<a href="https://github.com/alliah2025">
   <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/PNG/Color/Github.png" width="30">
 </a>
